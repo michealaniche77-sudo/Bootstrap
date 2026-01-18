@@ -1,0 +1,16 @@
+#boxes .card{
+    min-height: 250px;
+}
+#instructors img{
+    width: 100px;
+    background-color: rgb(219, 219, 219)
+}
+#instructors .card{
+    min-height: 375px;
+}
+/* Breakpoint for medium */
+@media (min-width: 768px){
+    .news-input{
+        width: 50%;
+    }
+}
